@@ -1,0 +1,72 @@
+# Build directories and CMake artifacts
+build/
+cmake-build-*/
+out/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+Testing/
+
+# Compiled objects, libraries, and executables
+*.o
+*.obj
+*.lo
+*.slo
+*.a
+*.la
+*.so
+*.so.*
+*.dylib
+*.dll
+*.lib
+*.exe
+*.out
+*.app
+*.d
+*.gch
+*.pch
+financial_forecasting_dp
+
+# IDE and editor temporary files
+.vscode/
+.idea/
+*.iml
+.clangd/
+.cache/
+compile_commands.json
+*.swp
+*.swo
+*~
+
+# Operating system temporary files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.bak
+
+# Personal environment files
+.env
+.env.*
+*.local
+
+# Credentials, keys, and secrets
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+.netrc
+*credentials*
+*secret*
+*token*
+
+# Large or unverified raw datasets (do not commit without source/license verification)
+data/raw/
+*.zip
+*.tar.gz
+*.tgz
+*.parquet
+*.h5
+*.hdf5
